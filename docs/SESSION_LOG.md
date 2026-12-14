@@ -444,3 +444,17 @@
 - All four paper sections are now drafted (Methods, Results, Discussion, Conclusion); none approved.
 
 **Next:** the authors review Sections 3-6 together; answer page limit and the GitHub / Zenodo question.
+
+### Later on 2026-12-14: open questions answered, repository set up
+- User answers: no page limit (Discussion 5.3 and 5.7 stay separate; every Results table stays); sample description
+  stays in 3.2 for now; Figure 8 = SHAP group chart (`shap_groups_hit100.png`, caption checked against the image);
+  the wording review has not started. Recorded in the drafts, `CLAUDE.md` and `docs/NEXT_SESSION.md`.
+- Repository: the folder is now a git repo on `main`, pushed to the user's private https://github.com/RenceChi/StudioFunds
+  (commit f1be681 on top of the remote's README commit). Added `README.md` (setup, data sources, pipeline, tests),
+  `requirements.txt` (versions used), `.gitignore` (data/, outputs/, *.pdf, key files) and `.gitattributes`
+  (`* -text`, so files keep their exact bytes). Scanned before pushing: no API key value, no IMDb person data; four
+  doc lines name the key file's location only. `src/00d` docstring now says `~/.tmdb_api_key` instead of a local
+  path. Main-case fingerprints still OK.
+- Zenodo needs a public repository: 3.13's placeholders stay until the authors make it public at submission.
+
+**Next:** the authors review Sections 3-6.

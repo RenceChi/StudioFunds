@@ -61,9 +61,11 @@ Rolling-origin updating adds nothing. Test AUC is 0.68-0.71.
    - `tests/recheck_sensitivity.py`.
 
    No resolution of them makes the flag pass (best case 0.936).
-5. **Only when the user asks: set up the GitHub repository.**
-   - The folder is not a git repo yet.
-   - Leave out `data/`, the TMDB API key and any output that lists IMDb names.
+5. **GitHub repository: set up 2026-12-14** (private, https://github.com/RenceChi/StudioFunds, branch `main`).
+   - Holds code, settings, plans, docs, README and requirements. `.gitignore` keeps out `data/`, `outputs/`, the
+     proposal PDF and any key file; `.gitattributes` turns off line-ending conversion so files keep their bytes.
+   - Commit and push only when the user asks. Before the paper is submitted, the repository must be made public and
+     archived on Zenodo to fill 3.13's URL and DOI.
 6. **Final assembly.**
    - Remove the source brackets from the Results (the Discussion's were replaced by Section 4 references on
      2026-12-14).

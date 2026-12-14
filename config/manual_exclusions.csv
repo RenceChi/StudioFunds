@@ -1,0 +1,44 @@
+tmdb_id,title,reason
+506664,Someone Wants to Talk with You,Excluded by researcher: financial values judged unreliable
+520393,Taxiwala,Excluded by researcher: revenue of 100M USD contradicted by sources
+1814199,The Book of Mormon,Excluded by researcher: Broadway stage musical; revenue is the stage gross not a film gross
+506972,Khaltoor,Excluded by researcher 2026-12-12: revenue of 100M USD contradicted by Iranian box office reports (about 55.8 billion rials)
+1003578,DeMonD the movie,Excluded by researcher 2026-12-12: no box office source found; round placeholder-like figures
+245992,Semen Demon,Excluded by researcher 2026-12-12: no box office source found; round placeholder-like figures
+505519,Booye Gandom,Excluded by researcher 2026-12-12: no box office source found; round placeholder-like figures
+508408,I'm His Wife,Excluded by researcher 2026-12-12: no box office source found; round placeholder-like figures
+436288,Tyler Perry's Madea on the Run - The Play,Excluded by researcher 2026-12-12: recorded stage play released on DVD; revenue is not a film gross
+72236,Mexican Bloodbath,Excluded by researcher 2026-12-12: no box office source found; round placeholder-like figures
+98344,Seediq Bale (Part 1),Excluded by researcher 2026-12-12: Parts 1 and 2 carry one combined money figure that cannot be split
+313230,Seediq Bale (Part 2),Excluded by researcher 2026-12-12: Parts 1 and 2 carry one combined money figure that cannot be split
+510313,Conditional Release,"Excluded by researcher 2026-12-12 (manual IMDb review, reject (money)): The match looks right (2017, 100 min vs 90), but $15k / $1.5M is the round Iranian pattern already excluded elsewhere."
+538831,Unbound,"Excluded by researcher 2026-12-12 (manual IMDb review, reject (money)): Same title and 97 min, IMDb 2020; $80k budget with $21M revenue is implausible for this film."
+1234845,Wall-E (French record),"Excluded by researcher 2026-12-12 (manual IMDb review, reject (duplicate)): Duplicate TMDB record: the real WALL·E (10681, tt0910970) is already in the sample."
+1435787,Raw (Grave),"Excluded by researcher 2026-12-12 (manual IMDb review, reject (duplicate)): Duplicate TMDB record: the real Raw (393519, tt4954522) is already in the sample."
+1298885,Bareilly Ki Barfi,"Excluded by researcher 2026-12-12 (manual IMDb review, reject (duplicate)): Duplicate TMDB record: the real one (467106, tt6967980) is already in the sample."
+1791559,Spider-Man: No Way Home (Chinese record),"Excluded by researcher 2026-12-12 (manual IMDb review, reject (duplicate)): Duplicate TMDB record: the real one (634649, tt10872600) is already in the sample."
+1305448,God of War,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Released 2018-04-20 with an $80M budget and runtime 999: this is the PlayStation video game, not the 2017 Chinese film."
+503872,Dreams,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Three IMDb films named Dreams; none matches the 166 min runtime."
+547177,Pari (Urdu),"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Both IMDb candidates are the Indian Pari (136 / 150 min); this record is the Pakistani film (112 min)."
+1106731,Temptation,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Korean title, Chinese language, candidate is 2018 and 70 min; no reliable match."
+1266829,Shift-e Nimeh Shab 2016,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Candidate is a 2005 film of 199 min."
+429771,D'Unbelievables One Hell of a Do,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): IMDb title is a 1994 comedy stage-show video."
+316498,Jayne Middlemiss: Love Yoga,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Yoga video."
+77755,Det' jo løgn,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): IMDb title is a TV series."
+960175,Karmafal Daata Shani,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): IMDb title is a TV series."
+559909,Tanha dar chand Daghighe Sukut,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Placeholder money; candidate is 2016."
+561786,Objects in Mirror,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Placeholder money."
+555969,Tarat,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Placeholder money."
+495347,Havas,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Placeholder money."
+1012874,Kuzenler Firarda,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Placeholder money."
+974180,Departures,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Candidate is a short; budget = revenue."
+1020253,Vacancy,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): 6 min runtime with $903M revenue: junk record."
+1814919,The Making of 'Nocturnal Animals',"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Making-of video."
+647225,The Traveler,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): 16 min; two candidates."
+683433,Yesterday,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): 20 min; candidate is a 1964 short."
+859016,Super headphones,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Candidate is an unrelated 1996 film."
+1515637,Open All Hours,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): Budget = revenue ($10k)."
+1270831,Rearick Film Studios' Doctor Mobius,"Excluded by researcher 2026-12-12 (manual IMDb review, reject): 30 min amateur production."
+1403949,Carrie The Musical,Excluded by researcher 2026-12-12: no 2012 film exists; stage show cast album / archive tape
+225519,Peter Gabriel - Live In Athens 1987,"Excluded by researcher 2026-12-12: concert video released on DVD/Blu-ray, not a theatrical film"
+35678,Dream Theater: Images And Words - Live In Tokyo,"Excluded by researcher 2026-12-12: concert video, not a theatrical film (history pool only)"

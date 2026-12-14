@@ -1,0 +1,19 @@
+# Data: never committed (IMDb's terms forbid republishing; raw downloads are untrusted)
+data/
+
+# Generated outputs: models, predictions and reports are rebuilt by the scripts
+outputs/
+
+# The research proposal (kept locally)
+*.pdf
+
+# Secrets: the TMDB API key lives outside the project (~/.tmdb_api_key); never commit one
+.tmdb_api_key
+.env
+*.key
+
+# Python and editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/

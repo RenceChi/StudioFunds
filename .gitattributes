@@ -1,0 +1,2 @@
+# Keep every file byte for byte (reports record hashes of config files)
+* -text
